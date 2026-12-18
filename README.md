@@ -23,3 +23,8 @@ Identificar genes expresados diferencialmente entre muestras control y tratadas.
 
 ## Licencia
 MIT. Ver [LICENSE](LICENSE).
+
+## Requisitos
+- FastQC
+- R con el paquete DESeq2 (Bioconductor)
+
